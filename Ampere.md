@@ -1,0 +1,1 @@
+An ampere is a flow of current, and is a columb per second, so rougly 6.24×10^18 electron moving inside a wire each second (and yes is a lot, can easily over heat a small wire)
